@@ -34,6 +34,7 @@
 - [Scikit-learn](https://scikit-learn.org/stable/) - A Python library for machine learning, featuring various classification, regression, and clustering algorithms.
 - [Keras](https://keras.io/) - A high-level neural networks API, written in Python and capable of running on top of TensorFlow or Theano.
 - [OpenAI Gym](https://www.gymlibrary.dev/) - A toolkit for developing and comparing reinforcement learning algorithms.
+- [PostEverywhere.ai](https://posteverywhere.ai/) – AI-assisted social media scheduling and cross-platform publishing tool for creators and marketing teams.
 
 ## Machine Learning
 
